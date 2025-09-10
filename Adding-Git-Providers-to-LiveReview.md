@@ -27,4 +27,4 @@ automatic AI code review will make your effort to set this up worthwhile.
 
 ## Git Integration Guide by Platform
 
-[Self-hosted Gitlab](gitprovider/Self-Hosted-Gitlab)
+[Self-hosted Gitlab](Self‐Hosted-GitLab)
