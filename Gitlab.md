@@ -1,33 +1,6 @@
 # Part 1: Prepare a Custom User for LiveReview  
 
-## 1.1 Create a User Starting with `LiveReview`  
-(Example: `LiveReviewBot` or `LiveReview1914`)  
-
-If you're the admin, one way to create a user is via the Admin area (see steps below). Other methods are also described in the [GitLab Docs](https://docs.gitlab.com/user/profile/account/create_accounts/).  
-
-### Create a User in the Admin Area  
-[GitLab Docs Reference](https://docs.gitlab.com/user/profile/account/create_accounts/#create-a-user-in-the-admin-area)  
-
-**Prerequisites:**  
-- You must be an administrator for the instance.  
-
-**Steps:**  
-1. On the left sidebar, at the bottom, select **Admin**.  
-2. Select **Overview > Users**.  
-3. Select **New user**.  
-4. In the **Account** section, enter the required account information.  
-5. (Optional) In the **Access** section, configure any project limits or user type settings.  
-6. Select **Create user**.  
-
-GitLab sends an email to the user with a sign-in link. The user must create a password when they first sign in. You can also directly [set a password](https://docs.gitlab.com/security/reset_user_password/#use-the-ui) for the user.  
-
-<img width="750" height="440" alt="image" src="https://github.com/user-attachments/assets/f7dbf379-455f-43cc-9002-aa8fc4215d44" />  
-
-<img width="668" height="290" alt="image" src="https://github.com/user-attachments/assets/3ec472f3-8de4-4cfc-8b54-20780bdacf0c" />  
-
-If you created a regular user, you may notice they don’t yet have access to any groups/projects:  
-
-<img width="750" height="450" alt="image" src="https://github.com/user-attachments/assets/c82c935f-66c2-4196-bbb5-595c2f77b917" />  
+Get an account in gitlab.com 
 
 ---
 
