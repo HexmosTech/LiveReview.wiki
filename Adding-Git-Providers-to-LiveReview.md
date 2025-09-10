@@ -16,6 +16,7 @@ For the steps (1), (2) and (3) above - the steps are a bit different for each pl
 
 We have experimented with automatic integration and decided there are too many "gotchas" with automated integration such as:
 
+1. Automatic User Creation APIs are highly limited - and many necessary actions depend on subtle or unclear API details of respective platforms. Automatic user management via APIs across platforms is not reliable.
 1. In the MR comments - the name that appears will usually be that of a human user for auto integration - this is misleading
 1. It is harder to audit and control access via automatic integration in a unifdied way across platforms
 1. For automatic integration - there are many limits to the level of MR interaction possible
