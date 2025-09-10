@@ -31,6 +31,10 @@ If you created a regular user - you may see that they don't have any group/proje
 
 <img width="750" height="450" alt="image" src="https://github.com/user-attachments/assets/c82c935f-66c2-4196-bbb5-595c2f77b917" />
 
+
+
+## Part 1.2: Provide access to relevant groups/projects to the new user
+
 You can manually goto the appropriate projects/groups and add the new user as a member:
 
 <img width="800" height="350" alt="image" src="https://github.com/user-attachments/assets/76236f69-d663-4def-b2a1-57a45505b1d5" />
@@ -43,12 +47,6 @@ Now in admin area - you can see the access:
 
 <img width="700" height="150" alt="image" src="https://github.com/user-attachments/assets/fbf035dc-3c5f-474b-9068-030f9392bf27" />
 
-
-
-
-
-
-## Part 1.2: Provide access to relevant groups/projects to the new user
 
 
 
