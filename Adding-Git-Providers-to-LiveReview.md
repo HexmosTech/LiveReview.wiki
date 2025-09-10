@@ -24,3 +24,7 @@ We have experimented with automatic integration and decided there are too many "
 Overall - we **strongly recommend** - the steps we have outlined below to create git integration. This is a *one-time action*,
 which once you've configured demands no or minimal effort from you to maintain. The overall productivity benefits provided by
 automatic AI code review will make your effort to set this up worthwhile.
+
+## Git Integration Guide by Platform
+
+[Self-hosted Gitlab](gitprovider/Self-Hosted-Gitlab)
