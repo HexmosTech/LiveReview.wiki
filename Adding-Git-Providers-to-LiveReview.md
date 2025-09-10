@@ -11,3 +11,15 @@ Regardless of the provider - we recommend the following method of integration:
 5. Trigger AI code review on MRs
 
 For the steps (1), (2) and (3) above - the steps are a bit different for each platform - so we will provide the exact steps or resources to achieve them.
+
+## But - why don't you automatically integrate the platform?
+
+We have experimented with automatic integration and decided there are too many "gotchas" with automated integration such as:
+
+1. In the MR comments - the name that appears will usually be that of a human user for auto integration - this is misleading
+1. It is harder to audit and control access via automatic integration in a unifdied way across platforms
+1. For automatic integration - there are many limits to the level of MR interaction possible
+
+Overall - we **strongly recommend** - the steps we have outlined below to create git integration. This is a *one-time action*,
+which once you've configured demands no or minimal effort from you to maintain. The overall productivity benefits provided by
+automatic AI code review will make your effort to set this up worthwhile.
