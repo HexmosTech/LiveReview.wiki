@@ -70,3 +70,19 @@ Copy the PAT token to memory.
 
 # Part 2: Supply New User's PAT to LiveReview and Trigger a Review
 
+Now you can login to LiveReview and goto `Git Providers -> Self-Hosted Gitlab`
+
+<img width="850" height="360" alt="image" src="https://github.com/user-attachments/assets/9ceb5925-cb74-4832-9bd5-8ee8979decb5" />
+
+Fill in the details. Give any friendly name, fill in the PAT, and provide the instance URL and submit
+
+<img width="981" height="759" alt="image" src="https://github.com/user-attachments/assets/674feb5d-c1df-40f0-81b6-817a88af4d15" />
+
+
+It should fetch the user's profile (avatar) and some basic details - like this:
+
+<img width="871" height="648" alt="image" src="https://github.com/user-attachments/assets/4875aea2-566c-4901-a8b8-6f0b3f343beb" />
+
+Just hit `Confirm and Save` to get the connector listing:
+
+<img width="850" height="300" alt="image" src="https://github.com/user-attachments/assets/79c282b6-a4ad-4d94-a8fa-161377c33479" />
