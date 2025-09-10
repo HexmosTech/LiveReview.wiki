@@ -31,7 +31,7 @@ Copy the generated token
 
 Goto Git Providers
 
-<img width="800" height="150" alt="image" src="https://github.com/user-attachments/assets/b92eac94-da38-4f3d-a974-70d1509815ba" />
+<img width="600" height="230" alt="image" src="https://github.com/user-attachments/assets/b92eac94-da38-4f3d-a974-70d1509815ba" />
 
 
 Enter the token and give friendly name
