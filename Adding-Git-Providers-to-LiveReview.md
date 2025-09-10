@@ -26,5 +26,6 @@ Overall, we **strongly recommend** following the steps outlined below to create 
 ## Git Integration Guide by Platform
 
 - [Self-hosted GitLab](Self‐Hosted-GitLab)
+- [Gitlab](Gitlab)
 - [Github](Github)
 - [BitBucket](BitBucket)
