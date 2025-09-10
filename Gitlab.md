@@ -54,10 +54,10 @@ Log in to LiveReview and go to:
 Fill in the details:  
 - Provide a friendly name.  
 - Enter the PAT.  
-- Add the instance URL.  
 - Submit.  
 
-<img width="981" height="759" alt="image" src="https://github.com/user-attachments/assets/674feb5d-c1df-40f0-81b6-817a88af4d15" />  
+<img width="800" height="550" alt="image" src="https://github.com/user-attachments/assets/d448c19a-1c14-4e77-a9b6-5f26bf27ae50" />
+  
 
 LiveReview should fetch the user’s profile (avatar) and some basic details, like this:  
 
