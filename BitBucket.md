@@ -4,13 +4,13 @@ Register a new bitbucket account and add that to all the workspaces/orgs necessa
 
 Make sure you can access and interact with the relevant repos.
 
-<img width="1918" height="885" alt="image" src="https://github.com/user-attachments/assets/1eb6ad83-f474-453f-a36e-4e920e76db4d" />
+<img width="950" height="440" alt="image" src="https://github.com/user-attachments/assets/1eb6ad83-f474-453f-a36e-4e920e76db4d" />
 
 
-<img width="1894" height="832" alt="image" src="https://github.com/user-attachments/assets/a79f561f-823d-4954-a829-00d9793e8a18" />
+<img width="900" height="415" alt="image" src="https://github.com/user-attachments/assets/a79f561f-823d-4954-a829-00d9793e8a18" />
 
 
-<img width="1159" height="421" alt="image" src="https://github.com/user-attachments/assets/ad36e962-1698-4629-a43f-c63299114865" />
+<img width="900" height="300" alt="image" src="https://github.com/user-attachments/assets/ad36e962-1698-4629-a43f-c63299114865" />
 
 
 <img width="874" height="873" alt="image" src="https://github.com/user-attachments/assets/238fb6f5-9ac5-41aa-b53d-ffdbba9d53f3" />
@@ -19,7 +19,7 @@ Make sure you can access and interact with the relevant repos.
 <img width="948" height="862" alt="image" src="https://github.com/user-attachments/assets/2e1def85-4f1d-4cc8-a219-456e46b20a07" />
 
 
-<img width="1212" height="405" alt="image" src="https://github.com/user-attachments/assets/dea31b0b-7c66-4843-a332-f864344430ef" />
+<img width="900" height="275" alt="image" src="https://github.com/user-attachments/assets/dea31b0b-7c66-4843-a332-f864344430ef" />
 
 Add all 4 of following:
 
