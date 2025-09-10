@@ -59,7 +59,7 @@ If you can't do that - just login as the new user with email/password.
 
 Then Goto: `User profile icon -> Preferences -> Access Tokens -> Add New Token`
 
-<img width="800" height="450" alt="image" src="https://github.com/user-attachments/assets/96e64cea-6db8-46c5-9bc2-9599e6ca1249" />
+<img width="900" height="450" alt="image" src="https://github.com/user-attachments/assets/96e64cea-6db8-46c5-9bc2-9599e6ca1249" />
 
 Then give it the following permissions and create a new PAT token:
 
