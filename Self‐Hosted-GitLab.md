@@ -47,12 +47,26 @@ Now in admin area - you can see the access:
 
 <img width="700" height="150" alt="image" src="https://github.com/user-attachments/assets/fbf035dc-3c5f-474b-9068-030f9392bf27" />
 
-
-
-
 ### Part 1.3: Get a PAT Token
 
-The next step is to acquire a PAT token 
+The next step is to acquire a PAT token for the new user (so that LiveReview can act on this new user's behalf)
+
+One option - if you're an admin is to *impersonate* as the new user:
+
+<img width="700" height="170" alt="image" src="https://github.com/user-attachments/assets/9b96d6f3-0c21-4410-99d4-6970581d8f84" />
+
+If you can't do that - just login as the new user with email/password.
+
+Then Goto: `User profile icon -> Preferences -> Access Tokens -> Add New Token`
+
+<img width="800" height="450" alt="image" src="https://github.com/user-attachments/assets/96e64cea-6db8-46c5-9bc2-9599e6ca1249" />
+
+Then give it the following permissions and create a new PAT token:
+
+<img width="600" height="400" alt="image" src="https://github.com/user-attachments/assets/996f24f4-434b-4a62-b7cc-4d2aef676158" />
+
+Copy the PAT token to memory.
+
 
 # Part 2: Supply New User's PAT to LiveReview and Trigger a Review
 
