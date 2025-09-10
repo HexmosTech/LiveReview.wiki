@@ -46,9 +46,10 @@ Copy the PAT to a secure location for later use.
 # Part 2: Connect LiveReview with the New User’s PAT  
 
 Log in to LiveReview and go to:  
-`Git Providers -> Self-Hosted GitLab`  
+`Git Providers -> Gitlab.com`  
 
-<img width="850" height="360" alt="image" src="https://github.com/user-attachments/assets/9ceb5925-cb74-4832-9bd5-8ee8979decb5" />  
+<img width="950" height="400" alt="image" src="https://github.com/user-attachments/assets/1307f6d7-9633-482f-a709-15aef06a36e5" />
+  
 
 Fill in the details:  
 - Provide a friendly name.  
