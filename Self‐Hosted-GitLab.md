@@ -6,6 +6,22 @@ If you're the admin - one way to create a user is via the Admin area (see below 
 
 ### Create a user in the Admin area[](https://docs.gitlab.com/user/profile/account/create_accounts/#create-a-user-in-the-admin-area "Permalink")
 
+
+Prerequisites:
+
+-   You must be an administrator for the instance.
+
+To create a user:
+
+1.  On the left sidebar, at the bottom, select **Admin**.
+2.  Select **Overview > Users**.
+3.  Select **New user**.
+4.  In the **Account** section, enter the required account information.
+5.  Optional. In the **Access** section, configure any project limits or user type settings.
+6.  Select **Create user**.
+
+GitLab sends an email to the user with a sign-in link, and the user must create a password when they first sign in. You can also directly [set a password](https://docs.gitlab.com/security/reset_user_password/#use-the-ui) for the user.
+
 <img width="750" height="440" alt="image" src="https://github.com/user-attachments/assets/f7dbf379-455f-43cc-9002-aa8fc4215d44" />
 
 
@@ -30,20 +46,7 @@ Now in admin area - you can see the access:
 
 
 
-Prerequisites:
 
--   You must be an administrator for the instance.
-
-To create a user:
-
-1.  On the left sidebar, at the bottom, select **Admin**.
-2.  Select **Overview > Users**.
-3.  Select **New user**.
-4.  In the **Account** section, enter the required account information.
-5.  Optional. In the **Access** section, configure any project limits or user type settings.
-6.  Select **Create user**.
-
-GitLab sends an email to the user with a sign-in link, and the user must create a password when they first sign in. You can also directly [set a password](https://docs.gitlab.com/security/reset_user_password/#use-the-ui) for the user.
 
 ## Part 1.2: Provide access to relevant groups/projects to the new user
 
