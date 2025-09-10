@@ -13,11 +13,11 @@ If you're the admin - one way to create a user is via the Admin area (see below 
 
 If you created a regular user - you may see that they don't have any group/project access:
 
-<img width="1494" height="874" alt="image" src="https://github.com/user-attachments/assets/c82c935f-66c2-4196-bbb5-595c2f77b917" />
+<img width="750" height="450" alt="image" src="https://github.com/user-attachments/assets/c82c935f-66c2-4196-bbb5-595c2f77b917" />
 
 You can manually goto the appropriate projects/groups and add the new user as a member:
 
-<img width="1770" height="684" alt="image" src="https://github.com/user-attachments/assets/76236f69-d663-4def-b2a1-57a45505b1d5" />
+<img width="800" height="350" alt="image" src="https://github.com/user-attachments/assets/76236f69-d663-4def-b2a1-57a45505b1d5" />
 
 And give them at least developer/maintainer permission:
 
