@@ -6,6 +6,9 @@ If you're the admin - one way to create a user is via the Admin area (see below 
 
 ### Create a user in the Admin area[](https://docs.gitlab.com/user/profile/account/create_accounts/#create-a-user-in-the-admin-area "Permalink")
 
+<img width="750" height="440" alt="image" src="https://github.com/user-attachments/assets/f7dbf379-455f-43cc-9002-aa8fc4215d44" />
+
+
 <img width="668" height="290" alt="image" src="https://github.com/user-attachments/assets/3ec472f3-8de4-4cfc-8b54-20780bdacf0c" />
 
 
