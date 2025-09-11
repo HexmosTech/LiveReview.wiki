@@ -16,4 +16,8 @@ It'll ask for your `sudo` password and will download all the necessary container
 
 <img width="900" height="430" alt="image" src="https://github.com/user-attachments/assets/16c47eaf-b181-41c0-8292-d1f0dc32c9c1" />
 
+Once installation is complete - you'll get details on where you can access the app:
+
+<img width="650" height="475" alt="image" src="https://github.com/user-attachments/assets/3c8c5d68-1e28-438f-b0bd-81630d2adec0" />
+
 
