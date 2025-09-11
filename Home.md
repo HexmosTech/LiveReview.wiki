@@ -14,7 +14,7 @@ Welcome to LiveReview docs, here you can find resources on how to make the best 
     1. [Google Gemini](Google-Gemini)
     2. [Ollama](Run-a-Secure,-Self‐Hosted-AI-Code-Review-Powered-by-Ollama)
 6. [Create Your First Review](Create-Your-First-Review)
-7. Add Your Team to LiveReview
+7. [Add Your Team to LiveReview](Add-Your-Team-to-LiveReview)
 8. Customize LiveReview to Your Team's Best Practices
 9. Productionize LiveReview
 10. Backup LiveReview
