@@ -8,7 +8,8 @@ You may find a prompt like this if you aren't logged in:
 
 You'll be presented with a signup screen:
 
-<img width="800" height="568" alt="image" src="https://github.com/user-attachments/assets/44be3cb3-3362-4664-85b1-1b7dedf13a30" />
+<img width="800" height="450" alt="image" src="https://github.com/user-attachments/assets/005e4706-226a-4d81-a654-0dbac62e00ab" />
+
 
 
 Just provide your details and you'll get a license key:
