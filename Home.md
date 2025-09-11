@@ -17,6 +17,11 @@ Welcome to LiveReview docs, here you can find resources on how to make the best 
 7. [Add Your Team to LiveReview](Add-Your-Team-to-LiveReview)
 8. [Customize LiveReview to Your Team's Best Practices](Customize-LiveReview-to-Your-Teams-Best-Practices)
 9. Productionize LiveReview
+    1. Update Configuration
+    2. Setup Reverse Proxy
+    3. Set Production URL
+    4. Update Webhooks
+    5. Trigger Review via Reviewer Assignment
 10. Backup LiveReview
 11. Update LiveReview
 
