@@ -8,7 +8,7 @@ You may find a prompt like this if you aren't logged in:
 
 You'll be presented with a signup screen:
 
-<img width="800" height="450" alt="image" src="https://github.com/user-attachments/assets/005e4706-226a-4d81-a654-0dbac62e00ab" />
+<img width="800" height="350" alt="image" src="https://github.com/user-attachments/assets/005e4706-226a-4d81-a654-0dbac62e00ab" />
 
 
 
