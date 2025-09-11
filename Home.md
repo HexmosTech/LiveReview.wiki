@@ -16,7 +16,7 @@ Welcome to LiveReview docs, here you can find resources on how to make the best 
 6. [Create Your First Review](Create-Your-First-Review)
 7. [Add Your Team to LiveReview](Add-Your-Team-to-LiveReview)
 8. [Customize LiveReview to Your Team's Best Practices](Customize-LiveReview-to-Your-Teams-Best-Practices)
-9. Productionize LiveReview
+9. [Productionize LiveReview](Productionize-LiveReview)
     1. Update Configuration
     2. Setup Reverse Proxy
     3. Set Production URL
