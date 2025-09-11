@@ -2,7 +2,7 @@ Welcome to LiveReview docs, here you can find resources on how to make the best 
 
 ## Practical Guides
 
-1. Get a LiveReview Licence
+1. [Get a LiveReview Licence](Get a LiveReview Licence)
 2. Download, Install and Run LiveReview
 3. Apply Licence to LiveReview
 4. [Add Git Provider to LiveReview](Adding-Git-Providers-to-LiveReview)
