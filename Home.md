@@ -18,9 +18,16 @@ Welcome to LiveReview docs, here you can find resources on how to make the best 
 7. Add Your Team to LiveReview
 8. Customize LiveReview to Your Team's Best Practices
 9. Productionize LiveReview
+10. Backup LiveReview
+11. Update LiveReview
+
 
 ## Benefits
 
 1. Technical Benefits
 2. Business Benefits
 
+
+## Reference
+
+1. `lrops.sh` 
