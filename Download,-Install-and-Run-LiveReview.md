@@ -11,3 +11,9 @@ curl -fsSL https://raw.githubusercontent.com/HexmosTech/LiveReview/main/lrops.sh
 # Or use the express flag (same as demo mode)
 curl -fsSL https://raw.githubusercontent.com/HexmosTech/LiveReview/main/lrops.sh | sudo bash -s -- --express
 ```
+
+It'll ask for your `sudo` password and will download all the necessary containers, configuration and so on for you to get basic access:
+
+<img width="900" height="430" alt="image" src="https://github.com/user-attachments/assets/16c47eaf-b181-41c0-8292-d1f0dc32c9c1" />
+
+
