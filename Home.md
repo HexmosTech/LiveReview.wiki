@@ -22,8 +22,8 @@ Welcome to LiveReview docs, here you can find resources on how to make the best 
     3. Set Production URL
     4. Update Webhooks
     5. Trigger Review via Reviewer Assignment
-10. Backup LiveReview
-11. Update LiveReview
+10. [Backup LiveReview](Backup-LiveReview)
+11. [Update LiveReview](Update-LiveReview)
 
 
 ## Benefits
