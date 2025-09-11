@@ -11,9 +11,8 @@ Welcome to LiveReview docs, here you can find resources on how to make the best 
     3. [GitHub](Github)
     4. [BitBucket](BitBucket)
 5. [Add AI Integration to LiveReview](Add-AI-Integration-to-LiveReview)
-    1. Gemini
-    2. Ollama
-    3. [Run a Secure, Self-Hosted AI Code Review Powered by Ollama](Run-a-Secure,-Self‐Hosted-AI-Code-Review-Powered-by-Ollama)
+    1. [Google Gemini](Google-Gemini)
+    2. [Ollama](Run-a-Secure,-Self‐Hosted-AI-Code-Review-Powered-by-Ollama)
 6. Create Your First Review
 7. Add Your Team to LiveReview
 8. Customize LiveReview to Your Team's Best Practices
