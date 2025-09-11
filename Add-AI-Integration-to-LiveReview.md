@@ -9,4 +9,9 @@ Or LiveReview can accommodate a fully self-hosted Ollama backend with optimized 
 LiveReview comes with AI backends with two support levels:
 
 1. **Recommended:** These backends have been end to end tested in detail - and have proven to work well with LiveReview's prompts and processing systems.
-2. **Experimental:** These backends have support at a system level but you may face issues along the way. If a particular backend is important to you - just cast your vote in the [poll](https://github.com/HexmosTech/LiveReview/discussions/9) and we will add full-fledged support for said model.
+2. **Experimental:** These backends have support at a system level but you may face issues along the way. If a particular backend is important to you - just cast your vote in the [poll](https://github.com/HexmosTech/LiveReview/discussions/9) and we will prioritize full-fledged support for the highly requested models.
+
+Here are some specific notes and guides on how to add particular AI Backends:
+
+1. [Google Gemini](Google-Gemini)
+2. [Ollama](Run-a-Secure,-Self‐Hosted-AI-Code-Review-Powered-by-Ollama)
