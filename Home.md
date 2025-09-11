@@ -6,10 +6,10 @@ Welcome to LiveReview docs, here you can find resources on how to make the best 
 2. [Download, Install and Run LiveReview](Download,-Install-and-Run-LiveReview)
 3. [Apply Licence to LiveReview](Apply-Licence-to-LiveReview)
 4. [Add Git Provider to LiveReview](Adding-Git-Providers-to-LiveReview)
-    1. Self-Hosted Gitlab
-    2. Gitlab
-    3. GitHub
-    4. BitBucket
+    1. [Self-Hosted Gitlab](Self‐Hosted-GitLab)
+    2. [Gitlab](Gitlab)
+    3. [GitHub](Github)
+    4. [BitBucket](BitBucket)
 5. Add AI Integration to LiveReview
     1. Gemini
     2. Ollama
