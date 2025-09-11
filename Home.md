@@ -24,7 +24,7 @@ Welcome to LiveReview docs, here you can find resources on how to make the best 
 ## Benefits
 
 1. [Technical Value](Technical-Value)
-2. [Business Value](Business Value)
+2. [Business Value](Business-Value)
 
 
 ## Reference
