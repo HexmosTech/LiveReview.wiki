@@ -14,7 +14,8 @@ You'll be presented with a signup screen:
 
 Just provide your details and you'll get a license key:
 
-<img width="800" height="500" alt="image" src="https://github.com/user-attachments/assets/3b390836-eac4-459a-85ab-e8de075064e1" />
+<img width="1207" height="757" alt="image" src="https://github.com/user-attachments/assets/897b4452-9d1c-48e3-bb0c-b5bc3c98626e" />
+
 
 Keep the license safe in a file or notebook. You'll need it later.
 
