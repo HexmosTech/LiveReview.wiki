@@ -1,8 +1,26 @@
 Welcome to LiveReview docs, here you can find resources on how to make the best use of LiveReview.
 
-Take a look at:
+## Practical Guides
 
-1. Onboarding Guide
-2. [Add Git Integrations](Adding-Git-Providers-to-LiveReview)
-3. Add AI Integration
-4. [Run a Secure, Self-Hosted AI Code Review Powered by Ollama](Run-a-Secure,-Self‐Hosted-AI-Code-Review-Powered-by-Ollama)
+1. Get a LiveReview Licence
+2. Download, Install and Run LiveReview
+3. Apply Licence to LiveReview
+4. [Add Git Provider to LiveReview](Adding-Git-Providers-to-LiveReview)
+    1. Self-Hosted Gitlab
+    2. Gitlab
+    3. GitHub
+    4. BitBucket
+5. Add AI Integration to LiveReview
+    1. Gemini
+    2. Ollama
+    3. [Run a Secure, Self-Hosted AI Code Review Powered by Ollama](Run-a-Secure,-Self‐Hosted-AI-Code-Review-Powered-by-Ollama)
+6. Create Your First Review
+7. Add Your Team to LiveReview
+8. Customize LiveReview to Your Team's Best Practices
+9. Productionize LiveReview
+
+## Benefits
+
+1. Technical Benefits
+2. Business Benefits
+
