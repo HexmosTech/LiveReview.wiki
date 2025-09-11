@@ -1,4 +1,4 @@
-## Technical Value
+
 
 1. Catches one-off errors instantly
 2. Flags unused variables
