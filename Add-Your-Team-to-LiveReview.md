@@ -10,7 +10,7 @@ The first thing to note here is the "Org Selector" dropdown in (1) below. Each t
 
 Once the org is selected move to `Settings -> User Management -> Add User`
 
-<img width="1908" height="859" alt="image" src="https://github.com/user-attachments/assets/333ea373-bc56-4c99-9d71-b5837603b7ab" />
+<img width="950" height="425" alt="image" src="https://github.com/user-attachments/assets/333ea373-bc56-4c99-9d71-b5837603b7ab" />
 
 You can create a new user in this form, and add. I will add an admin to the given org.
 
@@ -18,5 +18,5 @@ You can create a new user in this form, and add. I will add an admin to the give
 
 Once I hit "Add User", we get the new user in the list. They can login with the newly specified email and password now from the login page.
 
-<img width="900" height="250" alt="image" src="https://github.com/user-attachments/assets/cff66698-8ce5-4063-8c96-181a4c1627b8" />
+<img width="900" height="325" alt="image" src="https://github.com/user-attachments/assets/cff66698-8ce5-4063-8c96-181a4c1627b8" />
 
