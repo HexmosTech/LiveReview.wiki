@@ -153,5 +153,21 @@ I did a hard reload for `https://livereview.hexmos.com` in my browser, and I got
 
 
 ## Set Production URL
+
+In production, if you try to add a Git connector, it'll ask you to configure a domain URL first:
+
+<img width="950" height="440" alt="image" src="https://github.com/user-attachments/assets/3fd7caa5-f017-4aaa-8a00-091631ea32a2" />
+
+The reason for this is - because we want to configure how platforms such as Gitlab/Github/Bitbucket can send webhooks/notifications to our server. 
+
+You can Goto `Settings -> Instance`. There usually the path will be pre-filled via the address bar. If not you can type it out and hit "Save":
+
+<img width="950" height="420" alt="image" src="https://github.com/user-attachments/assets/d0b14802-93ff-4f03-8fe3-d0909972b093" />
+
+Now if you come back to Git connectors, you will have the buttons visible and the warnings will be gone:
+
+<img width="950" height="400" alt="image" src="https://github.com/user-attachments/assets/1c452876-d14c-4a6d-acb4-ade8f87f8c1d" />
+
+
 ## Update Webhooks
 ## Trigger Review via Reviewer Assignment
