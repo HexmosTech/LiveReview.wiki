@@ -149,7 +149,7 @@ certificate protecting transactions with the service.
 
 I did a hard reload for `https://livereview.hexmos.com` in my browser, and I got the app as expected:
 
-<img width="1918" height="946" alt="image" src="https://github.com/user-attachments/assets/83e9f785-e22d-4c1b-abbc-6dd4dc7dece8" />
+<img width="950" height="475" alt="image" src="https://github.com/user-attachments/assets/83e9f785-e22d-4c1b-abbc-6dd4dc7dece8" />
 
 
 ## Set Production URL
