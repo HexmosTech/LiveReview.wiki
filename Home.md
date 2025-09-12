@@ -35,4 +35,4 @@ Welcome to LiveReview docs, here you can find resources on how to make the best 
 
 ## Reference
 
-1. `lrops.sh` 
+1. [`lrops.sh`](lrops.sh-Reference)
