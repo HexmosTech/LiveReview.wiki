@@ -9,6 +9,13 @@ When you run `lrops.sh status` you should something like as follows:
 
 
 ## Update Configuration
+
+The next task is to turn on the production mode. 
+
+Run `lrops.sh set-mode prod` and enter "y" to continue:
+
+<img width="900" height="650" alt="image" src="https://github.com/user-attachments/assets/44665ee3-2596-4e0a-b5a0-0b00aad8a8f9" />
+
 ## Setup Reverse Proxy
 ## Set Production URL
 ## Update Webhooks
