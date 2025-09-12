@@ -179,7 +179,7 @@ You should have at least 1 connector like this in the "Your Connectors" section;
 
 You'll see the "Repository Access" section:
 
-<img width="900" height="500" alt="image" src="https://github.com/user-attachments/assets/9eb7255a-adfc-40d5-a342-ef0788bf854f" />
+<img width="900" height="550" alt="image" src="https://github.com/user-attachments/assets/9eb7255a-adfc-40d5-a342-ef0788bf854f" />
 
 
 
