@@ -43,6 +43,11 @@ choice.
 The first task is to setup an `A` record in your DNS manager such as Namecheap, GoDaddy or AWS Route 53, etc 
 so that `yourdomain.com` or `livereview.yourdomain.com` routes traffic to your server's public IP `A.B.C.D`.
 
+For example, in `hexmos.com` case - you can see the namecheap configuration as follows:
+
+<img width="900" height="460" alt="image" src="https://github.com/user-attachments/assets/75115252-2981-4b16-a42b-556e6bc582d8" />
+
+
 You can use [DNS Propagation Checker](https://www.google.com/search?q=dns+propagation&prmoud=ivns&sxsrf=AE3TifN_MBHxhptw3SIfZL21ExkeZRECVw:1757671771249&dpr=1.5) or `dig` command to validate this.
 
 Run `lrops.sh help nginx` or `lrops.sh help caddy` or `lrops.sh help apache` to get reverse proxy-specific
