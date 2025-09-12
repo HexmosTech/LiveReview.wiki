@@ -179,8 +179,20 @@ You should have at least 1 connector like this in the "Your Connectors" section;
 
 You'll see the "Repository Access" section:
 
-<img width="900" height="550" alt="image" src="https://github.com/user-attachments/assets/9eb7255a-adfc-40d5-a342-ef0788bf854f" />
+<img width="900" height="417" alt="image" src="https://github.com/user-attachments/assets/a2c23a45-3800-4925-87a8-ca572184762b" />
 
+
+Here, we have three categories possible:
+
+1. **Not connected:** It means - the only way to trigger a review is by using LiveReview's web UI with "New Review"
+1. **Manual Trigger:** You can assign a reviewer in the Gitlab/Github/BitBucket MR pages and LiveReview will pick it up and post review comments.
+1. **Automatic:** LiveReview will automatically trigger a review when it is opened or a change is posted to it. **As of now, this feature is not implemented yet.**
+
+To enable manual trigger, if it is not already enabled, just click on "Enable Manual Trigger for All Projects"
+
+<img width="900" height="175" alt="image" src="https://github.com/user-attachments/assets/6052b801-7534-4e84-8d83-f505ee9bd95c" />
+
+<img width="900" height="350" alt="image" src="https://github.com/user-attachments/assets/7bc0798d-db8e-41df-a570-ea02521f8c1b" />
 
 
 ## Trigger Review via Reviewer Assignment
