@@ -179,7 +179,7 @@ You should have at least 1 connector like this in the "Your Connectors" section;
 
 You'll see the "Repository Access" section:
 
-<img width="900" height="417" alt="image" src="https://github.com/user-attachments/assets/a2c23a45-3800-4925-87a8-ca572184762b" />
+<img width="800" height="417" alt="image" src="https://github.com/user-attachments/assets/a2c23a45-3800-4925-87a8-ca572184762b" />
 
 
 Here, we have three categories possible:
@@ -191,6 +191,8 @@ Here, we have three categories possible:
 To enable manual trigger, if it is not already enabled, just click on "Enable Manual Trigger for All Projects"
 
 <img width="900" height="175" alt="image" src="https://github.com/user-attachments/assets/6052b801-7534-4e84-8d83-f505ee9bd95c" />
+
+In the panel below - you can see project level progress:
 
 <img width="900" height="350" alt="image" src="https://github.com/user-attachments/assets/7bc0798d-db8e-41df-a570-ea02521f8c1b" />
 
