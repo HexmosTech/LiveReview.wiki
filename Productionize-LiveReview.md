@@ -198,3 +198,5 @@ In the panel below - you can see project level progress:
 
 
 ## Trigger Review via Reviewer Assignment
+
+<img width="950" height="414" alt="image" src="https://github.com/user-attachments/assets/7091463e-ac79-4aca-af9c-f7993af59aa3" />
