@@ -194,7 +194,7 @@ To enable manual trigger, if it is not already enabled, just click on "Enable Ma
 
 In the panel below - you can see project level progress:
 
-<img width="900" height="350" alt="image" src="https://github.com/user-attachments/assets/7bc0798d-db8e-41df-a570-ea02521f8c1b" />
+<img width="800" height="350" alt="image" src="https://github.com/user-attachments/assets/7bc0798d-db8e-41df-a570-ea02521f8c1b" />
 
 
 ## Trigger Review via Reviewer Assignment
