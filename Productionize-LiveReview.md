@@ -29,6 +29,30 @@ Run `lrops.sh show-mode` to confirm:
 <img width="900" height="398" alt="image" src="https://github.com/user-attachments/assets/a89bf1cb-eadf-47e3-a5a4-c75cddcad280" />
 
 ## Setup Reverse Proxy
+
+The goal now is to:
+
+1. Point `yourdomain.com` or `livereview.yourdomain.com` to your production server
+2. Get a reverse proxy to handle requests
+3. Pass the requests correctly to our docker containers
+4. Make sure SSL (https) works correctly
+
+This can be achieved in many ways. For reverse proxy you can use nginx, caddy, apache or any other tool of your
+choice.
+
+The first task is to setup an `A` record in your DNS manager such as Namecheap, GoDaddy or AWS Route 53, etc 
+so that `yourdomain.com` or `livereview.yourdomain.com` routes traffic to your server's public IP `A.B.C.D`.
+
+You can use [DNS Propagation Checker](https://www.google.com/search?q=dns+propagation&prmoud=ivns&sxsrf=AE3TifN_MBHxhptw3SIfZL21ExkeZRECVw:1757671771249&dpr=1.5) or `dig` command to validate this.
+
+Run `lrops.sh help nginx` or `lrops.sh help caddy` or `lrops.sh help apache` to get reverse proxy-specific
+instructions on how to route this traffic to the containers.
+
+Finally - you will need SSL certificates to secure the configuration. You can do `lrops.sh help ssl` to get
+some guidance. Usually you can use [let's encrypt](https://letsencrypt.org/) to get a certificate for free
+using their `certbot` command. You can also probably get it via Cloudflare or your organization's administrators
+can help you get a certificate.
+
 ## Set Production URL
 ## Update Webhooks
 ## Trigger Review via Reviewer Assignment
