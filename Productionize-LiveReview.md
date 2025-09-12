@@ -199,4 +199,8 @@ In the panel below - you can see project level progress:
 
 ## Trigger Review via Reviewer Assignment
 
-<img width="950" height="414" alt="image" src="https://github.com/user-attachments/assets/7091463e-ac79-4aca-af9c-f7993af59aa3" />
+
+You can trigger a review now by assigning a reviewer in the code host's MR interface:
+
+<img width="950" height="411" alt="image" src="https://github.com/user-attachments/assets/fcfb4938-1414-4ce1-9d18-59e3d0ed8940" />
+
