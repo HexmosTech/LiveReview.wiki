@@ -50,6 +50,11 @@ For example, in `hexmos.com` case - you can see the namecheap configuration as f
 
 You can use [DNS Propagation Checker](https://www.google.com/search?q=dns+propagation&prmoud=ivns&sxsrf=AE3TifN_MBHxhptw3SIfZL21ExkeZRECVw:1757671771249&dpr=1.5) or `dig` command to validate this.
 
+It looks like this in our case - you can still a few locations still waiting to get propagated:
+
+<img width="900" height="440" alt="image" src="https://github.com/user-attachments/assets/9ccac40b-2715-45dc-9f69-fa1223607d64" />
+
+
 Run `lrops.sh help nginx` or `lrops.sh help caddy` or `lrops.sh help apache` to get reverse proxy-specific
 instructions on how to route this traffic to the containers.
 
