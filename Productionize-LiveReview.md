@@ -170,4 +170,17 @@ Now if you come back to Git connectors, you will have the buttons visible and th
 
 
 ## Update Webhooks
+
+You can follow [Add Git Providers](Adding-Git-Providers-to-LiveReview) page if you haven't already to add at least 1 git connector to your LiveReview.
+
+You should have at least 1 connector like this in the "Your Connectors" section; click the "Cog" icon to see settings for that connector
+
+<img width="950" height="435" alt="image" src="https://github.com/user-attachments/assets/ed34ddae-d737-47eb-8b4b-d407993a0545" />
+
+You'll see the "Repository Access" section:
+
+<img width="900" height="460" alt="image" src="https://github.com/user-attachments/assets/9eb7255a-adfc-40d5-a342-ef0788bf854f" />
+
+
+
 ## Trigger Review via Reviewer Assignment
