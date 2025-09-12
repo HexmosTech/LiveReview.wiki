@@ -53,6 +53,10 @@ some guidance. Usually you can use [let's encrypt](https://letsencrypt.org/) to 
 using their `certbot` command. You can also probably get it via Cloudflare or your organization's administrators
 can help you get a certificate.
 
+This is a pretty standard thing to do for setting up any website or webapp. If you are facing any issues in
+your particular circumstance in getting this to work - just [Create an Issue](https://github.com/HexmosTech/LiveReview/issues) and
+our team will help you out.
+
 ## Set Production URL
 ## Update Webhooks
 ## Trigger Review via Reviewer Assignment
