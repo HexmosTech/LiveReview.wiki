@@ -26,3 +26,4 @@ lrops.sh --help | grep backup
     lrops.sh backup --backup-dir ~/my-backups          # Custom directory
     lrops.sh backup --backup-dir ~/my-backups my-name  # Custom directory + name
 ```
+
