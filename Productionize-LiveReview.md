@@ -133,7 +133,7 @@ Once the certificate was ready, I opened up the configuration file:
 ```
 vim /etc/nginx/sites-enabled/livereview
 
-# deleted the http-only block, commented out the https block (there's already a template)
+# deleted the http-only block, uncommented the https block (there's already a template)
 
 nginx -t # returned OK, no syntax errors
 sudo systemctl restart nginx
