@@ -57,6 +57,12 @@ This is a pretty standard thing to do for setting up any website or webapp. If y
 your particular circumstance in getting this to work - just [Create an Issue](https://github.com/HexmosTech/LiveReview/issues) and
 our team will help you out.
 
+The result of this step is that you can open `https://yourdomain.com` or `https://livereview.yourdomain.com` to
+get the login screen for LiveReview. And when you look at the URL bar - you can see that there is a valid SSL
+certificate protecting transactions with the service.
+
+TODO: Insert Screenshot
+
 ## Set Production URL
 ## Update Webhooks
 ## Trigger Review via Reviewer Assignment
