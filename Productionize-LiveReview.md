@@ -120,6 +120,25 @@ GENERAL SSL GUIDANCE:
 - Test your SSL setup: https://www.ssllabs.com/ssltest/
 ```
 
+In my particular case, I had to the following:
+
+Get the certificate only:
+
+```
+sudo certbot certonly -d livereview.hexmos.com
+```
+
+Once the certificate was ready, I opened up the configuration file:
+
+```
+vim /etc/nginx/sites-enabled/livereview
+
+# deleted the http-only block, commented out the https block (there's already a template)
+
+nginx -t # returned OK, no syntax errors
+sudo systemctl restart nginx
+```
+
 This is a pretty standard thing to do for setting up any website or webapp. If you are facing any issues in
 your particular circumstance in getting this to work - just [Create an Issue](https://github.com/HexmosTech/LiveReview/issues) and
 our team will help you out.
@@ -128,7 +147,10 @@ The result of this step is that you can open `https://yourdomain.com` or `https:
 get the login screen for LiveReview. And when you look at the URL bar - you can see that there is a valid SSL
 certificate protecting transactions with the service.
 
-TODO: Insert Screenshot
+I did a hard reload for `https://livereview.hexmos.com` in my browser, and I got the app as expected:
+
+<img width="1918" height="946" alt="image" src="https://github.com/user-attachments/assets/83e9f785-e22d-4c1b-abbc-6dd4dc7dece8" />
+
 
 ## Set Production URL
 ## Update Webhooks
