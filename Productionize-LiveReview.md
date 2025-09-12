@@ -58,10 +58,67 @@ It looks like this in our case - you can still a few locations still waiting to 
 Run `lrops.sh help nginx` or `lrops.sh help caddy` or `lrops.sh help apache` to get reverse proxy-specific
 instructions on how to route this traffic to the containers.
 
+High level instructions for nginx are as follows:
+
+```
+1. Install Nginx:
+   sudo apt update && sudo apt install nginx
+
+2. Copy the LiveReview Nginx template:
+   sudo cp ~/livereview/config/nginx.conf.example /etc/nginx/sites-available/livereview
+
+3. Edit the domain name:
+   sudo sed -i 's/your-domain.com/your-actual-domain.org/g' /etc/nginx/sites-available/livereview
+
+4. Enable the site:
+   sudo ln -s /etc/nginx/sites-available/livereview /etc/nginx/sites-enabled/
+   sudo nginx -t
+   sudo systemctl reload nginx
+```
+
+At this point - you can actually visit the URL to get the http (insecure) version of the app:
+
+<img width="950" height="480" alt="image" src="https://github.com/user-attachments/assets/f0b7d51f-b99f-48e6-b9ca-790e15211c7c" />
+
+
 Finally - you will need SSL certificates to secure the configuration. You can do `lrops.sh help ssl` to get
 some guidance. Usually you can use [let's encrypt](https://letsencrypt.org/) to get a certificate for free
 using their `certbot` command. You can also probably get it via Cloudflare or your organization's administrators
 can help you get a certificate.
+
+Here are general guidance on getting SSL certificate and configuring:
+
+```
+OPTION 1: Automatic SSL with Caddy (Recommended for new setups)
+- Handles certificates automatically
+- Zero manual certificate management
+- See: lrops.sh help caddy
+
+OPTION 2: Manual SSL with existing reverse proxy
+- Use your existing nginx/apache setup
+- Obtain certificates with certbot or your preferred method
+- Configure your reverse proxy to use certificates
+
+OPTION 3: Cloud/managed SSL
+- Use CloudFlare, AWS ALB, or similar services
+- Terminate SSL at the load balancer/CDN level
+- Point to your LiveReview ports (8888/8081)
+
+REQUIREMENTS FOR ALL APPROACHES:
+- Domain pointing to your server (DNS setup)
+- Ports 80 and 443 accessible
+- LiveReview running on ports 8888 (API) and 8081 (UI)
+
+REVERSE PROXY ROUTING:
+Route /api/* → http://127.0.0.1:8888
+Route /* → http://127.0.0.1:8081
+
+GENERAL SSL GUIDANCE:
+- Let's Encrypt is free and widely supported
+- Use certbot for most manual SSL setups
+- Configure automatic certificate renewal
+- Test your SSL setup: https://www.ssllabs.com/ssltest/
+```
 
 This is a pretty standard thing to do for setting up any website or webapp. If you are facing any issues in
 your particular circumstance in getting this to work - just [Create an Issue](https://github.com/HexmosTech/LiveReview/issues) and
