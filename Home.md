@@ -17,11 +17,12 @@ Welcome to LiveReview docs, here you can find resources on how to make the best 
 7. [Add Your Team to LiveReview](Add-Your-Team-to-LiveReview)
 8. [Customize LiveReview to Your Team's Best Practices](Customize-LiveReview-to-Your-Teams-Best-Practices)
 9. [Productionize LiveReview](Productionize-LiveReview)
-    1. Update Configuration
-    2. Setup Reverse Proxy
-    3. Set Production URL
-    4. Update Webhooks
-    5. Trigger Review via Reviewer Assignment
+    1. [Get Demo Mode Running](Productionize-LiveReview#get-demo-mode-running)
+    2. [Update Configuration](Productionize-LiveReview#update-configuration)
+    3. [Setup Reverse Proxy](Productionize-LiveReview#setup-reverse-proxy)
+    4. [Set Production URL](Productionize-LiveReview#set-production-url)
+    5. [Update Webhooks](Productionize-LiveReview#update-webhooks)
+    6. [Trigger Review via Reviewer Assignment](Productionize-LiveReview#trigger-review-via-reviewer-assignment)
 10. [Backup LiveReview](Backup-LiveReview)
 11. [Update LiveReview](Update-LiveReview)
 
