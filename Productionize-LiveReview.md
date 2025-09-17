@@ -45,8 +45,7 @@ so that `yourdomain.com` or `livereview.yourdomain.com` routes traffic to your s
 
 For example, in `hexmos.com` case - you can see the namecheap configuration as follows:
 
-<img width="900" height="460" alt="image" src="https://github.com/user-attachments/assets/75115252-2981-4b16-a42b-556e6bc582d8" />
-
+<img width="850" height="410" alt="image" src="https://github.com/user-attachments/assets/2ac5bca6-7e3e-4e79-995b-ad299884ca6f" />
 
 You can use [DNS Propagation Checker](https://www.google.com/search?q=dns+propagation&prmoud=ivns&sxsrf=AE3TifN_MBHxhptw3SIfZL21ExkeZRECVw:1757671771249&dpr=1.5) or `dig` command to validate this.
 
