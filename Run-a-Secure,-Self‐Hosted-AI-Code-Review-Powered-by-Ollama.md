@@ -197,8 +197,7 @@ I get something like:
 OK, now try to get a response from `mistral:7b` model
 
 ```
- curl -X POST "http://<your_ip>/ollama/api/generate"      -H "Authorization: Bearer <your_jwt>"      -H "Content-Type: application/json"      -d '{ "model": "mistral:7b", "prompt": "Explain quan
-tum computing in simple terms.", "stream": false }'
+curl -X POST "http://<your_ip>/ollama/api/generate"      -H "Authorization: Bearer <your_jwt>"      -H "Content-Type: application/json"      -d '{ "model": "mistral:7b", "prompt": "Explain quantum computing in simple terms.", "stream": false }'
 ```
 
 
