@@ -33,7 +33,7 @@ Search and select a scope
 
 <img width="900" height="275" alt="image" src="https://github.com/user-attachments/assets/dea31b0b-7c66-4843-a332-f864344430ef" />
 
-Add all 5 of the following scopes:
+Add all 7 of the following scopes:
 
 <img width="849" height="508" alt="image" src="https://github.com/user-attachments/assets/2b3aa2f8-2229-4de4-be2a-c5413bab33ee" />
 
