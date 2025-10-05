@@ -33,9 +33,10 @@ Search and select a scope
 
 <img width="900" height="275" alt="image" src="https://github.com/user-attachments/assets/dea31b0b-7c66-4843-a332-f864344430ef" />
 
-Add all 4 of the following scopes:
+Add all 5 of the following scopes:
 
-<img width="940" height="454" alt="image" src="https://github.com/user-attachments/assets/4c325584-44cd-4df0-89cb-69f141e53535" />
+<img width="919" height="400" alt="image" src="https://github.com/user-attachments/assets/e0bdb5cb-fb14-44c1-ac71-600e507dfd6a" />
+
 
 
 Copy API token
