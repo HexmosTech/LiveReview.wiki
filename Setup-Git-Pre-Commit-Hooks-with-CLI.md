@@ -16,3 +16,5 @@ The LiveReview CLI is called `lrc`. It is usually installed in `/usr/local/bin/l
 
 You'll get instructions for installing the tool like so:
 
+<img width="550" height="225" alt="image" src="https://github.com/user-attachments/assets/8dff29e9-8f9b-436e-bb5e-df42a85be3fc" />
+
