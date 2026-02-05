@@ -8,6 +8,7 @@ Welcome to LiveReview docs, here you can find resources on how to make the best 
 1. [Add AI Integration to LiveReview](Add-AI-Integration-to-LiveReview)
     1. [Google Gemini](Google-Gemini)
     1. [Ollama](Run-a-Secure,-Self‐Hosted-AI-Code-Review-Powered-by-Ollama)
+1. [Setup Git Pre-Commit Hooks with CLI](Setup-Git-Pre-Commit-Hooks-with-CLI)
 1. [Create Your First Review](Create-Your-First-Review)
 1. [Add Git Provider to LiveReview](Adding-Git-Providers-to-LiveReview)
     1. [Self-Hosted Gitlab](Self‐Hosted-GitLab)
