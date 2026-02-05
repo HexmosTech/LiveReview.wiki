@@ -41,3 +41,7 @@ You can see the review in `http://localhost:8000` and it has clearly found the a
 
 <img width="890" height="475" alt="image" src="https://github.com/user-attachments/assets/a255f70c-275c-468c-a3bb-fc856b761ca9" />
 
+We can Commit, or Commit & Push or Skip the review right from the webui. Since this is an accidental change, we can skip the change.
+
+<img width="600" height="100" alt="image" src="https://github.com/user-attachments/assets/98f78a56-3c7e-4f60-9168-097afd30ffcb" />
+ 
