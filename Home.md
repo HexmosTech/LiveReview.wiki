@@ -15,6 +15,7 @@ Welcome to LiveReview docs, here you can find resources on how to make the best 
     1. [Gitlab](Gitlab)
     1. [GitHub](Github)
     1. [BitBucket](BitBucket)
+    1. [Gitea](Gitea)
 1. [Add Your Team to LiveReview](Add-Your-Team-to-LiveReview)
 1. [Customize LiveReview to Your Team's Best Practices](Customize-LiveReview-to-Your-Teams-Best-Practices)
 1. [Productionize LiveReview](Productionize-LiveReview)
