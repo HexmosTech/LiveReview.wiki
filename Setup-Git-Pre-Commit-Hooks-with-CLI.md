@@ -26,3 +26,18 @@ Now - goto a git repo, and make a change:
 
 <img width="550" height="290" alt="image" src="https://github.com/user-attachments/assets/9d94087f-15e9-4691-b72d-dd94c94cebef" />
 
+Now try:
+
+```
+git add .
+git commit
+```
+
+This will automatically trigger the pre-commit hook:
+
+<img width="562" height="243" alt="image" src="https://github.com/user-attachments/assets/497e7d63-365e-4d42-ae95-e965e5cfbefd" />
+
+You can see the review in `http://localhost:8000` and it has clearly found the accidental addition we did above:
+
+<img width="890" height="475" alt="image" src="https://github.com/user-attachments/assets/a255f70c-275c-468c-a3bb-fc856b761ca9" />
+
