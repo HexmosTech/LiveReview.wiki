@@ -44,4 +44,9 @@ You can see the review in `http://localhost:8000` and it has clearly found the a
 We can Commit, or Commit & Push or Skip the review right from the webui. Since this is an accidental change, we can skip the change.
 
 <img width="600" height="100" alt="image" src="https://github.com/user-attachments/assets/98f78a56-3c7e-4f60-9168-097afd30ffcb" />
+
+If you  want to disable lrc hooks for a given repo - just do `git lrc hooks disable`. You can find all the hook options below:
+
+<img width="620" height="301" alt="image" src="https://github.com/user-attachments/assets/16f65165-457f-4328-b5f7-91b122f697d6" />
+
  
