@@ -18,3 +18,6 @@ You'll get instructions for installing the tool like so:
 
 <img width="550" height="225" alt="image" src="https://github.com/user-attachments/assets/8dff29e9-8f9b-436e-bb5e-df42a85be3fc" />
 
+You can copy/paste the command and get it installed. Notice that it'll configure global hooks automatically for all repos by default (don't worry - you can disable hooks on individual projects if you wish):
+
+<img width="610" height="196" alt="image" src="https://github.com/user-attachments/assets/1e9dcfc8-549b-4c48-b955-9927325c7919" />
