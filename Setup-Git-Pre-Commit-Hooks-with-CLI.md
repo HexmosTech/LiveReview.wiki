@@ -6,7 +6,7 @@ The LiveReview CLI is called `lrc`. It is usually installed in `/usr/local/bin/l
 
 ## Insallation
 
-<img width="639" height="316" alt="image" src="https://github.com/user-attachments/assets/c22e7d60-85d1-4615-b89c-0928d62e3fdd" />
+<img width="739" height="416" alt="image" src="https://github.com/user-attachments/assets/c22e7d60-85d1-4615-b89c-0928d62e3fdd" />
 
 1. Goto Settings
 1. Goto API Keys
