@@ -27,6 +27,7 @@ Welcome to LiveReview docs, here you can find resources on how to make the best 
     1. [Trigger Review via Reviewer Assignment](Productionize-LiveReview#trigger-review-via-reviewer-assignment)
 1. [Backup LiveReview](Backup-LiveReview)
 1. [Update LiveReview](Update-LiveReview)
+1. [Install and Self-host Livereview](How-to-Set-Up-Self%E2%80%90Hosted-LiveReview-for-Your-Org-in-Under-2-Hours)
 
 
 ## Benefits
