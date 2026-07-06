@@ -1,3 +1,5 @@
+if you prefer watching a demo video, check out: https://youtu.be/n5dNZWjRhbA
+
 ## Part 1: Get a [dev.azure](https://dev.azure.com/) account starting with `LiveReview` (ex: `LiveReview2108`)
 
 1. Add the new user as a member to your org: `https://dev.azure.com/<your org>/_settings/users`
