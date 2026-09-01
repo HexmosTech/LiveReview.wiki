@@ -5,9 +5,7 @@ You can follow the article for [Demo Mode](Download,-Install-and-Run-LiveReview)
 
 When you run `lrops.sh status` you should something like as follows:
 
-<img width="1326" height="360" alt="image" src="https://github.com/user-attachments/assets/4336efba-565b-4f01-9641-b14711c4ecfa" />
-
-
+<img width="1208" height="362" alt="image" src="https://github.com/user-attachments/assets/de3fa746-10e4-4e48-aa4f-ad3a1e29bb94" />
 
 
 ## Update Configuration
