@@ -1,8 +1,7 @@
 Welcome to LiveReview docs, here you can find resources on how to make the best use of LiveReview.
 
 ## Practical Guides
-
-1. [Get a LiveReview Licence](Get-a-LiveReview-Licence)
+ 
 1. [Download, Install and Run LiveReview](Download,-Install-and-Run-LiveReview)
 1. [Apply Licence to LiveReview](Apply-Licence-to-LiveReview)
 1. [Add AI Integration to LiveReview](Add-AI-Integration-to-LiveReview)
