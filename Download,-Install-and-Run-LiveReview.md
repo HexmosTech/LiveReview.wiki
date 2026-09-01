@@ -14,8 +14,7 @@ curl -fsSL https://raw.githubusercontent.com/HexmosTech/LiveReview/master/lrops.
 
 It'll ask for your `sudo` password and will download all the necessary containers, configuration and so on for you to get basic access. Here I am adding `--force` to the end of command because I want to replace an existing installation:
 
-
-<img width="1215" height="769" alt="image" src="https://github.com/user-attachments/assets/3d3c0464-a6f9-4e8e-972c-18e1ffc001d6" />
+<img width="1203" height="701" alt="image" src="https://github.com/user-attachments/assets/08235680-a457-4988-bbf0-1afb40e27731" />
 
 Once installation is complete - you'll get details on where you can access the app:
 
