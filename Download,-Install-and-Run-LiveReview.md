@@ -6,10 +6,10 @@ If you're ready with docker, start the app like this:
 
 ```
 # Quick demo setup (localhost only, no webhooks)
-curl -fsSL https://raw.githubusercontent.com/HexmosTech/LiveReview/main/lrops.sh | sudo bash -s -- setup-demo
+curl -fsSL https://raw.githubusercontent.com/HexmosTech/LiveReview/master/lrops.sh | sudo bash -s -- setup-demo
 
 # Or use the express flag (same as demo mode)
-curl -fsSL https://raw.githubusercontent.com/HexmosTech/LiveReview/main/lrops.sh | sudo bash -s -- --express
+curl -fsSL https://raw.githubusercontent.com/HexmosTech/LiveReview/master/lrops.sh | sudo bash -s -- --express
 ```
 
 It'll ask for your `sudo` password and will download all the necessary containers, configuration and so on for you to get basic access. Here I am adding `--force` to the end of command because I want to replace an existing installation:
