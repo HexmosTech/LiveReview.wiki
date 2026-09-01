@@ -4,8 +4,8 @@
 You can follow the article for [Demo Mode](Download,-Install-and-Run-LiveReview) and make sure the software is running first in your target server.
 
 When you run `lrops.sh status` you should something like as follows:
-
-<img width="1124" height="394" alt="image" src="https://github.com/user-attachments/assets/212c3c30-1c67-4b74-870f-4f022ed7b80f" />
+ 
+<img width="903" height="394" alt="image" src="https://github.com/user-attachments/assets/ccdd35e2-9d49-4df0-b106-4e7b5f2c27a6" />
 
 ## Update Configuration
 
