@@ -18,7 +18,9 @@ It'll ask for your `sudo` password and will download all the necessary container
 
 Once installation is complete - you'll get details on where you can access the app:
 
-<img width="650" height="475" alt="image" src="https://github.com/user-attachments/assets/3c8c5d68-1e28-438f-b0bd-81630d2adec0" />
+
+<img width="1215" height="769" alt="image" src="https://github.com/user-attachments/assets/3d3c0464-a6f9-4e8e-972c-18e1ffc001d6" />
+
 
 You can usually access the UI at `http://localhost:8081` as follows - enter the details, to get get started:
 
