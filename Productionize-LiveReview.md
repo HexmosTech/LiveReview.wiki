@@ -60,15 +60,41 @@ High level instructions for nginx are as follows:
    sudo apt update && sudo apt install nginx
 
 2. Copy the LiveReview Nginx template:
-   sudo cp ~/livereview/config/nginx.conf.example /etc/nginx/sites-available/livereview
+   sudo cp ~/livereview/config/nginx.conf.example /etc/nginx/sites-available/livereview.conf
 
 3. Edit the domain name:
-   sudo sed -i 's/your-domain.com/your-actual-domain.org/g' /etc/nginx/sites-available/livereview
+   sudo sed -i 's/your-domain.com/your-actual-domain.org/g' /etc/nginx/sites-available/livereview.conf
+   e.g. for livereview.google.com:
+   sudo sed -i 's/your-domain.com/livereview.google.com/g' /etc/nginx/sites-available/livereview.conf
 
 4. Enable the site:
-   sudo ln -s /etc/nginx/sites-available/livereview /etc/nginx/sites-enabled/
+   sudo ln -s /etc/nginx/sites-available/livereview.conf /etc/nginx/sites-enabled/
    sudo nginx -t
    sudo systemctl reload nginx
+```
+
+Use the `.conf` suffix for the filename. Some nginx builds include site files with
+`include sites-enabled/*.conf`, and a file without the extension is then silently ignored -
+`nginx -t` still passes and nothing appears to be wrong.
+
+### Check your work with `lrops.sh doctor`
+
+After each step you can run:
+
+```
+lrops.sh doctor yourdomain.com
+```
+
+It tests each layer separately - the app, this machine's nginx on port 80 and on port 443, and
+what the public internet actually receives - and then tells you which layer is the problem.
+Most "the site is down" situations are just those layers disagreeing:
+
+```
+  app  :8888/health   200
+  app  :8081/         200
+  origin :80          200
+  origin :443         -
+  public https://     521
 ```
 
 At this point - you can actually visit the URL to get the http (insecure) version of the app:
@@ -126,7 +152,7 @@ sudo certbot certonly -d livereview.hexmos.com
 Once the certificate was ready, I opened up the configuration file:
 
 ```
-vim /etc/nginx/sites-enabled/livereview
+vim /etc/nginx/sites-enabled/livereview.conf
 
 # deleted the http-only block, uncommented the https block (there's already a template)
 
@@ -146,6 +172,56 @@ I did a hard reload for `https://livereview.hexmos.com` in my browser, and I got
 
 <img width="950" height="475" alt="image" src="https://github.com/user-attachments/assets/83e9f785-e22d-4c1b-abbc-6dd4dc7dece8" />
 
+
+### If your domain is behind Cloudflare (or another CDN)
+
+This is worth reading before you conclude something is broken. If your domain is proxied
+through Cloudflare, finishing the four nginx steps above can still leave you looking at an
+error page, because those steps produce an **HTTP-only** origin while Cloudflare, depending on
+its SSL/TLS mode, connects to your server over **HTTPS on port 443**.
+
+Cloudflare's own error code tells you exactly what is wrong:
+
+| What you see | What it means | Fix |
+| --- | --- | --- |
+| **521** | Cloudflare is connecting over HTTPS, but your server has nothing listening on port 443 | Complete the SSL step below, or set Cloudflare's SSL mode to *Flexible* |
+| **526** | Your origin certificate is not trusted - Cloudflare is on *Full (strict)* and your certificate is self-signed | Use a real certificate (Let's Encrypt) |
+| **525** | The TLS handshake with your origin failed | Check `ssl_certificate` / `ssl_certificate_key` paths |
+| **522** | Cloudflare could not reach your server in time | Usually a firewall blocking Cloudflare's IPs - check `sudo ufw status` |
+
+The most reliable setup, and the one we recommend, is to **always terminate TLS on your own
+server** with a real certificate. That single configuration is correct whether or not a CDN is
+in front of you, and whichever SSL mode it uses:
+
+| Your setup | Origin with port 80 + port 443 and a real certificate |
+| --- | --- |
+| No CDN, DNS points straight at the server | Works |
+| Cloudflare, *Flexible* mode | Works (Cloudflare uses port 80) |
+| Cloudflare, *Full* mode | Works (Cloudflare uses port 443) |
+| Cloudflare, *Full (strict)* mode | Works (the certificate is trusted) |
+
+An HTTP-only origin fails two of those four, and a self-signed certificate fails one - which is
+why it is worth doing properly the first time rather than discovering it later.
+
+One thing to keep in mind while issuing a certificate: Let's Encrypt's HTTP-01 challenge has to
+reach `/.well-known/acme-challenge/` on your server. The bundled nginx template keeps that path
+served over plain HTTP for exactly this reason, so leave it in place. If your CDN blocks it, use
+a DNS-01 challenge instead.
+
+### A note on direct port access
+
+The containers publish ports 8081 and 8888 on all interfaces, so `http://YOUR_SERVER_IP:8081`
+reaches the app directly - bypassing your reverse proxy, your TLS, and your CDN. Before going
+live, either firewall those ports or bind them to localhost in `~/livereview/docker-compose.yml`:
+
+```
+ports:
+    - "127.0.0.1:8081:8081"
+    - "127.0.0.1:8888:8888"
+```
+
+Then `cd ~/livereview && docker compose up -d --force-recreate`. `lrops.sh doctor` warns you if
+it detects this.
 
 ## Set Production URL
 
