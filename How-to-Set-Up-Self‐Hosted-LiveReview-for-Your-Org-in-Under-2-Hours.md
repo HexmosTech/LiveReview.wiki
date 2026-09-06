@@ -20,13 +20,13 @@ LiveReview provides an interactive installer (`lrops.sh`) that sets up the datab
 **Option A: Express Mode (Recommended for quick start)**
 Skips prompts and uses secure, auto-generated defaults.
 ```bash
-curl -fsSL https://raw.githubusercontent.com/HexmosTech/LiveReview/main/lrops.sh | bash -s -- --express
+curl -fsSL https://raw.githubusercontent.com/HexmosTech/LiveReview/master/lrops.sh | bash -s -- --express
 ```
 
 **Option B: Interactive Mode**
 Guides you through optional configurations like setting custom ports and database passwords.
 ```bash
-curl -fsSL https://raw.githubusercontent.com/HexmosTech/LiveReview/main/lrops.sh | bash
+curl -fsSL https://raw.githubusercontent.com/HexmosTech/LiveReview/master/lrops.sh | bash
 ```
 <img width="100%" height="auto" alt="08604d9e-23ab-4764-896e-21b7050ee715" src="https://github.com/user-attachments/assets/0773b7ef-f104-4dfe-afa1-5bad35f37945" />
 

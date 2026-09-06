@@ -3,17 +3,17 @@ LiveReview Operations Script (lrops.sh)
 
 USAGE:
     # Quick installation (recommended)
-    curl -fsSL https://raw.githubusercontent.com/HexmosTech/LiveReview/main/lrops.sh | bash -s -- --express
+    curl -fsSL https://raw.githubusercontent.com/HexmosTech/LiveReview/master/lrops.sh | bash -s -- --express
 
     # Two-mode setup commands (new!)
     lrops.sh setup-demo                # Quick demo mode setup (localhost only)
     lrops.sh setup-production          # Production mode setup (with reverse proxy)
 
     # Interactive installation
-    curl -fsSL https://raw.githubusercontent.com/HexmosTech/LiveReview/main/lrops.sh | bash
+    curl -fsSL https://raw.githubusercontent.com/HexmosTech/LiveReview/master/lrops.sh | bash
 
     # Specific version installation
-    curl -fsSL https://raw.githubusercontent.com/HexmosTech/LiveReview/main/lrops.sh | bash -s -- --version=v1.2.3 --express
+    curl -fsSL https://raw.githubusercontent.com/HexmosTech/LiveReview/master/lrops.sh | bash -s -- --version=v1.2.3 --express
 
     # Management commands (after installation)
     lrops.sh status                    # Show installation status
