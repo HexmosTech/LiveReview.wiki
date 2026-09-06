@@ -17,21 +17,20 @@ Each backup is a plain directory containing:
 ## Create a backup
 
 ```
-cd ~/livereview
-./lrops.sh backup my-backup-name
+lrops.sh backup my-backup-name
 ```
 
 Omit the name for an auto-generated one:
 
 ```
-./lrops.sh backup
+lrops.sh backup
 # creates: manual-20260906_143022-version-1.0.2
 ```
 
 Or use `quick-backup` for a one-command timestamped backup:
 
 ```
-./lrops.sh quick-backup
+lrops.sh quick-backup
 # creates: quickbackup-20260906_143022-version-1.0.2
 ```
 
@@ -40,18 +39,18 @@ Or use `quick-backup` for a one-command timestamped backup:
 ## List and inspect backups
 
 ```
-./lrops.sh list-backups
+lrops.sh list-backups
 ```
 
 ```
-./lrops.sh backup-info my-backup-name-20260906_143022-version-1.0.2
+lrops.sh backup-info my-backup-name-20260906_143022-version-1.0.2
 ```
 
 ## Back up to a custom or external location
 
 ```
-./lrops.sh backup --backup-dir /mnt/external-drive my-backup-name
-./lrops.sh backup --backup-dir ~/my-backups weekly-backup
+lrops.sh backup --backup-dir /mnt/external-drive my-backup-name
+lrops.sh backup --backup-dir ~/my-backups weekly-backup
 ```
 
 Useful for network drives, USB drives, or a directory you separately sync elsewhere (see [Backing Up LiveReview to S3](Backing-Up-LiveReview-to-S3)).
@@ -59,7 +58,7 @@ Useful for network drives, USB drives, or a directory you separately sync elsewh
 ## Delete a backup
 
 ```
-./lrops.sh delete-backup my-backup-name-20260906_143022-version-1.0.2
+lrops.sh delete-backup my-backup-name-20260906_143022-version-1.0.2
 ```
 
 ## Automate it

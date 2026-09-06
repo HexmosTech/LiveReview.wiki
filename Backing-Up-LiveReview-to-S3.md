@@ -3,8 +3,7 @@ Sync LiveReview backups to S3 with `rclone`, and restore from them.
 ## 1. Create a backup
 
 ```
-cd ~/livereview
-./lrops.sh backup pretest
+lrops.sh backup pretest
 ```
 
 See [Backup LiveReview](Backup-LiveReview) for the full command reference.
@@ -52,10 +51,9 @@ rclone ls livereview-s3:your-bucket/backups/livereview/
 rclone copy livereview-s3:your-bucket/backups/livereview/pretest-20260905_143910-version-1.0.1 \
   ~/livereview/backups/pretest-20260905_143910-version-1.0.1 --progress
 
-cd ~/livereview
-./lrops.sh stop
-./lrops.sh restore pretest-20260905_143910-version-1.0.1
-./lrops.sh start
+lrops.sh stop
+lrops.sh restore pretest-20260905_143910-version-1.0.1
+lrops.sh start
 ```
 
 ## Related

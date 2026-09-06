@@ -47,8 +47,7 @@ If you're testing with a bare IP address (no domain), skip this step entirely �
 This matters even for a working reverse proxy: in demo mode, LiveReview hardcodes its API URL to `http://localhost:<port>`, which only works when the browser and server are the same machine. Behind Apache, from any other machine, that breaks all API calls even though the page loads.
 
 ```
-cd ~/livereview
-./lrops.sh set-mode production
+lrops.sh set-mode production
 ```
 
 ## Firewall
@@ -74,8 +73,7 @@ sudo ufw status
 **Run it:**
 
 ```
-cd ~/livereview
-sudo ./lrops.sh setup-ssl yourdomain.com you@example.com
+sudo lrops.sh setup-ssl yourdomain.com you@example.com
 ```
 
 You'll be prompted to choose which reverse proxy is in use — select **Apache**. `lrops.sh` then:
@@ -145,8 +143,7 @@ sudo apache2ctl configtest
 You're likely still in demo mode. See [Switch LiveReview to production mode](#4-switch-livereview-to-production-mode) — demo mode hardcodes the API URL to `localhost`, which breaks once the app is accessed through a reverse proxy from any other machine.
 
 ```
-cd ~/livereview
-./lrops.sh set-mode production
+lrops.sh set-mode production
 ```
 
 Hard-refresh the browser afterward (the old page may have cached the broken API URL in memory).
@@ -156,7 +153,7 @@ Hard-refresh the browser afterward (the old page may have cached the broken API 
 You ran it without the email argument, so `certbot` fell back to an interactive prompt that doesn't handle non-interactive input cleanly. Re-run with an email:
 
 ```
-sudo ./lrops.sh setup-ssl yourdomain.com you@example.com
+sudo lrops.sh setup-ssl yourdomain.com you@example.com
 ```
 
 ### `setup-ssl` fails to obtain a certificate
