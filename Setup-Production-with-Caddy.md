@@ -41,6 +41,7 @@ nslookup yourdomain.com
 - Enter your domain and verify worldwide propagation
    
 ##### e) Command-line verification from different locations:
+
 ```
 # Use different DNS servers to check consistency
 dig @8.8.8.8 yourdomain.com        # Google DNS
@@ -58,29 +59,35 @@ dig @208.67.222.222 yourdomain.com # OpenDNS
 #### 2. Verify network connectivity
 
 #####  a) Check ports 80 and 443 are accessible from internet:
-      # From another machine/location, test:
-      telnet yourdomain.com 80
-      telnet yourdomain.com 443
-   
+```
+# From another machine/location, test:
+telnet yourdomain.com 80
+telnet yourdomain.com 443
+```
 ##### b) Check firewall rules:
-      sudo ufw status
-      # Ensure ports 80 and 443 are allowed
-   
+```
+sudo ufw status
+# Ensure ports 80 and 443 are allowed
+```  
 #####  c) Check cloud security groups (AWS/GCP/Azure/DigitalOcean):
-      # Verify inbound rules allow TCP ports 80 and 443 from 0.0.0.0/0
+- Verify inbound rules allow TCP ports 80 and 443 from 0.0.0.0/0
    
 #####  d) Test with online port checker:
-      • Visit: https://www.yougetsignal.com/tools/open-ports/
-      • Enter your domain and test ports 80, 443
+- Visit: https://www.yougetsignal.com/tools/open-ports/
+- Enter your domain and test ports 80, 443
 
 #### 3. Verify no port conflicts
 ##### a) Check nothing else is using ports 80/443:
-      sudo ss -tlnp | grep ':80\|:443'
-      sudo netstat -tlnp | grep ':80\|:443'
+
+```
+sudo ss -tlnp | grep ':80\|:443'
+sudo netstat -tlnp | grep ':80\|:443'
+```
+
    
 ##### b) If Apache/nginx already running, you'll need to:
-      • Stop them temporarily, OR
-      • Configure them as the reverse proxy (recommended)
+- Stop them temporarily, OR
+- Configure them as the reverse proxy (recommended)
 
 #### 4. Final verification checklist
 - Domain resolves to correct IP globally (whatsmydns.net shows green)
@@ -101,10 +108,10 @@ curl http://localhost:8081/          # Should return HTML
 - Let's Encrypt and other CAs verify domain ownership by checking that your domain resolves to the requesting server.
 
 #### Troubleshooting DNS Issues
-   • If DNS propagation is incomplete, wait - don't proceed
-   • If different regions show different IPs, contact your DNS provider
-   • If using Cloudflare, ensure proxy is disabled (gray cloud) for SSL setup
-   • Check TTL settings - lower TTL (300-900 seconds) speeds up changes
+- If DNS propagation is incomplete, wait - don't proceed
+- If different regions show different IPs, contact your DNS provider
+- If using Cloudflare, ensure proxy is disabled (gray cloud) for SSL setup
+- Check TTL settings - lower TTL (300-900 seconds) speeds up changes
 
 
 
