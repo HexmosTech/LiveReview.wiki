@@ -6,14 +6,14 @@ curl -fsSL https://raw.githubusercontent.com/HexmosTech/LiveReview/master/lrops.
 
 ### Step 2: Enter database and JWT
 
-![Database and JWT configuration prompt]()
+<img width="960" height="339" alt="image" src="https://github.com/user-attachments/assets/1a08238d-2862-42d0-9a4b-961683750854" />
 
 ### Step 3: Wait for the installation to complete
 
-![Installation progress and completion]()
+<img width="897" height="446" alt="image" src="https://github.com/user-attachments/assets/9d38bd71-e259-4668-a574-62b0710b7c9d" />
 
 ### Step 4: Complete the prerequisites
-These information can also be viewed via the lrops.sh help caddy command
+These information can also be viewed via the `lrops.sh help caddy` command
 
 #### 1. Verify your domain points to this server
 #####  a) Get your server's public IP address:
@@ -31,14 +31,14 @@ nslookup yourdomain.com
 
    
 ##### c) Verify DNS propagation globally (CRITICAL):
-  • Visit: https://www.whatsmydns.net/
-  • Enter your domain name
-  • Select "A" record type
-  • Confirm ALL locations show your server's IP
+- Visit: https://www.whatsmydns.net/
+- Enter your domain name
+- Select "A" record type
+- Confirm ALL locations show your server's IP
       
 ##### d) Alternative DNS propagation check:
-  • Visit: https://dnschecker.org/
-  • Enter your domain and verify worldwide propagation
+- Visit: https://dnschecker.org/
+- Enter your domain and verify worldwide propagation
    
 ##### e) Command-line verification from different locations:
 ```
@@ -50,10 +50,10 @@ dig @208.67.222.222 yourdomain.com # OpenDNS
 
    
 ##### Common mistakes to avoid
-   • Don't proceed if DNS shows different IPs in different locations
-   • Wait for full global propagation (can take up to 48 hours)
-   • Ensure you're checking the RIGHT domain (not www. vs non-www)
-   • Verify both A record AND any CNAME records point correctly
+- Don't proceed if DNS shows different IPs in different locations
+- Wait for full global propagation (can take up to 48 hours)
+- Ensure you're checking the RIGHT domain (not www. vs non-www)
+- Verify both A record AND any CNAME records point correctly
 
 #### 2. Verify network connectivity
 
@@ -83,19 +83,25 @@ dig @208.67.222.222 yourdomain.com # OpenDNS
       • Configure them as the reverse proxy (recommended)
 
 #### 4. Final verification checklist
-- ✅ Domain resolves to correct IP globally (whatsmydns.net shows green)
-- ✅ Ports 80 and 443 are open from internet (telnet/port checker works)  
-- ✅ No services currently using ports 80/443 (ss/netstat shows clear)
-- ✅ LiveReview is running and accessible on ports 8888/8081 locally
-	- Test LiveReview accessibility:
-	- curl http://localhost:8888/health    # Should return OK
-	- curl http://localhost:8081/          # Should return HTML
+- Domain resolves to correct IP globally (whatsmydns.net shows green)
+- Ports 80 and 443 are open from internet (telnet/port checker works)  
+- No services currently using ports 80/443 (ss/netstat shows clear)
+- LiveReview is running and accessible on ports 8888/8081 locally
+
+```
+curl http://localhost:8888/health    # Should return OK
+```
+
+```
+curl http://localhost:8081/          # Should return HTML
+```
+
 #### Note
-- Without proper DNS pointing to your server, SSL certificates CANNOT be obtained.
+- Without proper DNS pointing to your server, SSL certificates cannot be obtained.
 - Let's Encrypt and other CAs verify domain ownership by checking that your domain resolves to the requesting server.
 
 #### Troubleshooting DNS Issues
-   • If DNS propagation is incomplete, WAIT - don't proceed
+   • If DNS propagation is incomplete, wait - don't proceed
    • If different regions show different IPs, contact your DNS provider
    • If using Cloudflare, ensure proxy is disabled (gray cloud) for SSL setup
    • Check TTL settings - lower TTL (300-900 seconds) speeds up changes
@@ -156,7 +162,7 @@ sudo systemctl reload caddy
 sudo systemctl status caddy
 ```
 
-![Caddy service status showing active]()
+<img width="1920" height="278" alt="image" src="https://github.com/user-attachments/assets/bf4a2f40-460f-48df-83f3-13fadeb36840" />
 
 #### 2. View the logs
 
@@ -164,7 +170,7 @@ sudo systemctl status caddy
 sudo journalctl -u caddy -f
 ```
 
-![Caddy logs output]()
+<img width="1917" height="103" alt="image" src="https://github.com/user-attachments/assets/7fd9b22d-eb6f-4754-9115-693a37410cf4" />
 
 
 #### 3. Test the proxy
