@@ -27,6 +27,7 @@ Welcome to LiveReview docs, here you can find resources on how to make the best 
     1. [Set Production URL](Productionize-LiveReview#set-production-url)
     1. [Update Webhooks](Productionize-LiveReview#update-webhooks)
     1. [Trigger Review via Reviewer Assignment](Productionize-LiveReview#trigger-review-via-reviewer-assignment)
+1. [Setup Production with Caddy](Setup-Production-with-Caddy)
 1. [Backup LiveReview](Backup-LiveReview)
     1. [Restoring a LiveReview Backup](Restoring-a-LiveReview-Backup)
     1. [Backing Up LiveReview to S3](Backing-Up-LiveReview-to-S3)
