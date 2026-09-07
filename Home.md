@@ -3,6 +3,7 @@ Welcome to LiveReview docs, here you can find resources on how to make the best 
 ## Practical Guides
  
 1. [Download, Install and Run LiveReview](Download,-Install-and-Run-LiveReview)
+1. [How to Set Up Self‐Hosted LiveReview for Your Org in Under 2 Hours](How-to-Set-Up-Self‐Hosted-LiveReview-for-Your-Org-in-Under-2-Hours)
 1. [Apply Licence to LiveReview](Apply-Licence-to-LiveReview)
 1. [Add AI Integration to LiveReview](Add-AI-Integration-to-LiveReview)
     1. [Google Gemini](Google-Gemini)
