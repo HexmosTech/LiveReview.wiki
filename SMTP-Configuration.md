@@ -13,8 +13,6 @@ Self-hosted only: **Settings → SMTP** (`/settings#smtp`), visible to organizat
 | Sender Email (From) | Should match the authenticated account for providers that enforce it |
 | Skip TLS Verification | Leave **unchecked** unless your server uses a self-signed certificate |
 
-LiveReview auto-negotiates STARTTLS for any port other than `465`: it connects plain, checks whether the server advertises the `STARTTLS` extension, and upgrades automatically — no separate toggle needed. Port `465` alone uses implicit TLS from the start. "Skip TLS Verification" only controls certificate validation (`InsecureSkipVerify`), not whether STARTTLS happens.
-
 Click **Test Connection** (or **Send Test Email**) to confirm before saving.
 
 ## Troubleshooting
