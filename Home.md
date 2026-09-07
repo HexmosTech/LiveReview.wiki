@@ -18,6 +18,7 @@ Welcome to LiveReview docs, here you can find resources on how to make the best 
     1. [Gitea](Gitea)
     1. [Azure-DevOps](Azure-DevOps)
 1. [Add Your Team to LiveReview](Add-Your-Team-to-LiveReview)
+1. [SMTP Configuration](SMTP-Configuration)
 1. [Customize LiveReview to Your Team's Best Practices](Customize-LiveReview-to-Your-Teams-Best-Practices)
 1. [Productionize LiveReview](Productionize-LiveReview)
     1. [Get Demo Mode Running](Productionize-LiveReview#get-demo-mode-running)
