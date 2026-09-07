@@ -141,7 +141,7 @@ sudo sed -i 's/your-domain.com/your-actual-domain.org/g' /etc/caddy/Caddyfile
 ```
 
 #### Example
-For example, if your domain is livereview.google.com, then you have to replace yout-actual-domain with your domain
+If your domain is `livereview.google.com`, then you have to replace `your-actual-domain` with your domain
 
 So the command becomes
 
