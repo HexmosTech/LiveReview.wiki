@@ -132,7 +132,7 @@ sudo apt update
 sudo apt install caddy
 ```
 
-
+sudo systemctl status caddy
 ### Step 6: Copy and configure the caddy template
 
 ```
@@ -169,6 +169,7 @@ sudo systemctl reload caddy
 sudo systemctl status caddy
 ```
 
+
 <img width="1920" height="278" alt="image" src="https://github.com/user-attachments/assets/bf4a2f40-460f-48df-83f3-13fadeb36840" />
 
 #### 2. View the logs
@@ -176,6 +177,7 @@ sudo systemctl status caddy
 ```
 sudo journalctl -u caddy -f
 ```
+
 
 <img width="1917" height="103" alt="image" src="https://github.com/user-attachments/assets/7fd9b22d-eb6f-4754-9115-693a37410cf4" />
 
