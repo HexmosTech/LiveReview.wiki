@@ -26,7 +26,7 @@ You can usually access the UI at `http://localhost:8081` as follows - enter the 
 
 <img width="950" height="470" alt="image" src="https://github.com/user-attachments/assets/3ff5de0b-00ab-46b9-8928-4c31654f750c" />
 
-On first login - you'll get a notice on "Demo Mode". What this means is - the app provides basic review facilities, but some special webhook related features won't be available. Don't worry about it now - you can productionize app later. For now - close that window.
+On first login - you'll get a notice on "Demo Mode". What this means is - the app provides basic review facilities, but some special webhook related features won't be available. Don't worry about it now - you can [productionize the app](Productionize-LiveReview) later. For now - close that window.
 
 <img width="950" height="435" alt="image" src="https://github.com/user-attachments/assets/979fdea1-dd14-4174-b4c7-b66cf060af1a" />
 
