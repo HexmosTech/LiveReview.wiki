@@ -30,11 +30,3 @@ On first login - you'll get a notice on "Demo Mode". What this means is - the ap
 
 <img width="950" height="435" alt="image" src="https://github.com/user-attachments/assets/979fdea1-dd14-4174-b4c7-b66cf060af1a" />
 
-You should see the license window - you can paste the Licence [from previous step](Get-a-LiveReview-Licence) here (or click "Get Licence" link there to get a License)
-
-<img width="810" height="538" alt="image" src="https://github.com/user-attachments/assets/4c32b9b8-65d6-47e1-8e5e-a9e098538048" />
-
-Enter the license and hit save - you'll get something like this:
-
-<img width="850" height="435" alt="image" src="https://github.com/user-attachments/assets/57fdcdce-0ea9-4bc7-81c6-e66d9aa8673c" />
-
