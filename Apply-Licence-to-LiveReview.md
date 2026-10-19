@@ -1,4 +1,4 @@
-A licence is optional. Without one, LiveReview runs on the **Free 30k** plan: up to 30,000 lines of code reviewed per month, using your own AI provider API key. A licence removes the monthly limit.
+A licence is optional. Without one, LiveReview runs on the **Free 30k** plan: up to 30,000 lines of code reviewed per month. A licence removes the monthly limit.
 
 ## Apply for a Licence
 
