@@ -1,4 +1,4 @@
-A licence is optional. Without one, LiveReview runs on the **Free 30k** plan: up to 30,000 lines of code reviewed per month. A licence removes the monthly limit.
+Purchase a LiveReview licence for unlimited lines of code reviews.
 
 ## Apply for a Licence
 
